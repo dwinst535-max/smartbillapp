@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SmartBillApp"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvVersion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Version: 1.0"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvDeveloper"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Developer: Dwi Apriyani Nasution"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvStudentID"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2025633816"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvCourse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Course: ICT602 - Mobile Technology and Development"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvCopyright"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© 2025 Dwi Apriyani Nasution. All rights reserved."
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvGithub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GitHub: https://github.com/username/SmartBillApp"
+            android:autoLink="web"
+            android:layout_gravity="center_horizontal"
+            android:textColor="#0000FF"
+            android:paddingBottom="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
